@@ -21,7 +21,7 @@ pedantic = true
 nursery = true
 
 [dependencies]
-mimalloc = { version = "0.1.52", default-features = false }
+mimalloc = { version = "3.7.3", default-features = false }
 
 colored = { version = "3.1.1", default-features = false }
 
