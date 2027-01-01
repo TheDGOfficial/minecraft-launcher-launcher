@@ -13,7 +13,7 @@ categories = ["games", "launchers", "wrappers"]
 
 edition = "2024"
 #TODO bump with every Rust version
-rust-version = "1.102.0"
+rust-version = "1.103.0"
 exclude = ["/.github/*"]
 
 [package.metadata.clippy]
